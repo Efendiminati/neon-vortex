@@ -75,7 +75,6 @@ class GameScene : public Gorgon::Scene {
 public:
     GameScene(Gorgon::SceneManager &parent, Gorgon::SceneID id);
     bool RequiresKeyInput() const override { return true; }
-    void KeyEvent(Gorgon::Input::Key key, float state) override;
     void StartFresh();
 
     static GameScene *Current() { return current; }
@@ -84,6 +83,7 @@ protected:
     void first_activation() override;
     void activate() override;
     void deactivate() override;
+    void keyevent(Gorgon::Input::Key key, float state) override;
     void doframe(unsigned delta) override;
     void render() override;
 

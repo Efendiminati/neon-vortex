@@ -1,6 +1,6 @@
 # Neon Vortex
 
-A 2D arcade space shooter built with the [Gorgon](https://github.com/Efendiminati/Gorgon) C++ framework, featuring procedural CGI sprites, Gaussian glow halos, procedural WAV audio synthesis, JSON save/high-score storage, and a built-in feature self-test.
+A 2D arcade space shooter built with the [Gorgon](https://github.com/darkgazeorg/Gorgon) C++ framework, featuring procedural CGI sprites, Gaussian glow halos, procedural WAV audio synthesis, JSON save/high-score storage, and a built-in feature self-test.
 
 ## Building
 

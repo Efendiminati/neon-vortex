@@ -349,25 +349,15 @@ void GameScene::activate() {
         engine->Player().firing = false;
         if(parent) engine->SetViewportSize(parent->GetInteriorSize());
     }
-    // Window::Add(Layer&) inserts into contentslayer, which sits UNDER UI::Window::widgetlayer
-    // (where Scene::ui's full-window Panel lives and swallows all mouse events).
-    // Attach mouse directly to the top-level Layer stack so it sits above widgetlayer.
-    if(parent) {
-        ui.Resize(UI::Pixels(parent->GetInteriorSize().Width, 44));
-        parent->Gorgon::Layer::Add(mouse);
-    }
 }
 
 void GameScene::deactivate() {
     if(engine) {
         engine->Player().firing = false;
     }
-    if(mouse.HasParent()) {
-        mouse.GetParent().Remove(mouse);
-    }
 }
 
-void GameScene::KeyEvent(Input::Key key, float state) {
+void GameScene::keyevent(Input::Key key, float state) {
     using namespace Input::Keyboard;
     bool down = (state > 0.5f);
     auto &p = engine->Player();

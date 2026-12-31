@@ -182,6 +182,8 @@ int main(int argc, char **argv) {
     ctx.saveData = SaveManager::Load(ctx.savePath);
 
     Gorgon::SceneManager manager({960, 640}, "Neon Vortex — Gorgon Showcase");
+    // Window X button: stop the scene loop too, otherwise the process keeps running with no window.
+    manager.ClosingEvent.Register([&manager](bool &) { manager.Quit(); });
     Gorgon::UI::Initialize(6);
 
     manager.NewScene<MainMenuScene>(SCENE_MENU);

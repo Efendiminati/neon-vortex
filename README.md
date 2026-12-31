@@ -2,6 +2,10 @@
 
 A 2D arcade space shooter built with the [Gorgon](https://github.com/darkgazeorg/Gorgon) C++ framework, featuring procedural CGI sprites, Gaussian glow halos, procedural WAV audio synthesis, JSON save/high-score storage, and a built-in feature self-test.
 
+## Windows download
+
+Get `Neon-Vortex-1.0.0-windows-x86_64.zip` from the [releases page](https://github.com/Efendiminati/neon-vortex/releases), unzip it and run `NeonVortex.exe`. Needs 64-bit Windows 10 or 11 and a graphics driver with Vulkan support. The file is not code-signed, so SmartScreen may show a warning on first start.
+
 ## Linux download
 
 Get `Neon-Vortex-1.0.0-linux-x86_64.tar.gz` from the [releases page](https://github.com/Efendiminati/neon-vortex/releases), then:
